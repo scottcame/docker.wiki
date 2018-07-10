@@ -137,4 +137,10 @@ Sun Jun 24 17:09:59 2018
 
 Note that to run containers with the GPU available, you have to use the nvidia runtime
 
+#### Running a container with R to use the GPU
 
+The `scottcame/r-keras-cuda-gpu` image has the `keras` package installed and configured to use the GPU flavor of tensorflow.  You can spin up a container like so:
+
+```
+docker run -it --rm --runtime=nvidia scottcame/r-keras-cuda-gpu R
+```
